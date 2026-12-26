@@ -86,6 +86,13 @@
   }
   footer{text-align:center;color:#a99a85;font-size:.85rem;margin-top:30px;}
   .credibility{text-align:center;color:#c9bca8;font-size:.9rem;margin-top:-18px;margin-bottom:26px;}
+  .gallery-intro{color:#e5ddd0;line-height:1.6;margin-top:0;}
+  .gallery-intro strong{color:var(--gold-light);}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px;}
+  @media(max-width:520px){.gallery{grid-template-columns:1fr;}}
+  .gallery figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:rgba(0,0,0,.15);}
+  .gallery img{display:block;width:100%;height:220px;object-fit:cover;}
+  .gallery figcaption{padding:10px 12px;color:#cfc3ae;font-size:.82rem;line-height:1.3;}
 </style>
 </head>
 <body>
@@ -180,6 +187,36 @@
     <h2 style="color:var(--gold-light);margin-top:0;">📦 Entrega dos kits</h2>
     <div class="date">Terça-feira, 29/12</div>
     <p style="color:#cfc3ae;margin-bottom:0;">Direto na Obra Social Dona Meca</p>
+  </div>
+
+  <div class="card">
+    <h2 style="color:var(--gold-light);margin-top:0;">🏠 Conheça a Obra Social Dona Meca</h2>
+    <p class="gallery-intro">
+      Há mais de <strong>28 anos</strong> a OSDM é referência no Rio de Janeiro em habilitação e reabilitação de
+      crianças e jovens com deficiência. No endereço de Taquara, oferece atendimento terapêutico
+      <strong>gratuito</strong> a cerca de <strong>200 crianças e adolescentes de 0 a 17 anos</strong>, em sua
+      maioria de famílias em situação de vulnerabilidade social — com fisioterapia, fonoaudiologia, hidroterapia,
+      psicologia, pedagogia, terapia ocupacional e psicomotricidade, além de atividades socioculturais e esportivas
+      para as crianças e suas famílias.
+    </p>
+    <div class="gallery">
+      <figure>
+        <img src="img/osdm-banner.jpg" alt="Banner institucional da Obra Social Dona Meca">
+        <figcaption>A instituição, há 28 anos em Taquara (RJ)</figcaption>
+      </figure>
+      <figure>
+        <img src="img/osdm-psicomotricidade.jpg" alt="Sala de psicomotricidade da Obra Social Dona Meca">
+        <figcaption>Sala de psicomotricidade, usada nas terapias</figcaption>
+      </figure>
+      <figure>
+        <img src="img/osdm-artes.jpg" alt="Desenhos feitos pelas crianças atendidas, expostos na parede">
+        <figcaption>Desenhos das crianças atendidas, no mural da casa</figcaption>
+      </figure>
+      <figure>
+        <img src="img/osdm-leitura.jpg" alt="Sala de leitura inclusiva da Obra Social Dona Meca">
+        <figcaption>Sala de leitura inclusiva</figcaption>
+      </figure>
+    </div>
   </div>
 
   <div class="card">
