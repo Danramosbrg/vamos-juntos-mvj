@@ -48,6 +48,15 @@
   .meta-line{margin-top:14px;color:#e5ddd0;font-size:1.05rem;}
   .meta-sub{color:var(--gold-light);font-size:.95rem;margin-top:6px;font-weight:600;}
   .updated{color:#a99a85;font-size:.75rem;margin-top:14px;}
+  .share-btn{
+    display:inline-flex; align-items:center; gap:8px; margin-top:18px;
+    background:var(--gold); color:var(--navy); border:none; padding:12px 26px;
+    border-radius:30px; font-weight:700; cursor:pointer; font-size:.92rem;
+    font-family:inherit; box-shadow:0 6px 16px rgba(212,160,60,.35);
+    transition:transform .15s ease, background .15s ease;
+  }
+  .share-btn:hover{background:var(--gold-light); transform:translateY(-2px);}
+  .share-btn:active{transform:translateY(0);}
   .donors h2{color:var(--gold-light); font-size:1.3rem; margin-top:0; margin-bottom:4px;}
   .donors-sub{color:#cfc3ae;font-size:.88rem;margin:0 0 18px;}
   .donor-grid{display:flex;flex-wrap:wrap;gap:10px;}
@@ -135,12 +144,13 @@
     </div>
     <div class="meta-line">Meta: <strong>R$ 2.000</strong></div>
     <div class="meta-sub" id="faltaLine">Meta alcançada! 🎉 Obrigado a todos que ajudaram ou participaram de alguma forma dessa ação social!</div>
+    <button class="share-btn" onclick="shareSite()">📤 Compartilhar</button>
     <div class="updated">Atualizado em 28/12</div>
   </div>
 
   <div class="card donors">
     <h2>🙌 Quem fez isso acontecer</h2>
-    <p class="donors-sub">22 pessoas e parceiros, cada um à sua forma 💛</p>
+    <p class="donors-sub">Muitos amigos e parceiros, cada um à sua forma 💛</p>
     <div class="donor-grid">
       <span class="donor-pill"><span class="donor-avatar">D</span>Dan B.</span>
       <span class="donor-pill"><span class="donor-avatar">J</span>Jessica P.</span>
@@ -287,6 +297,20 @@
 </div>
 
 <script>
+function shareSite(){
+  const url = window.location.href;
+  const text = 'Ajude a Obra Social Dona Meca com o Movimento Vamos Juntos 🤝';
+  if(navigator.share){
+    navigator.share({title:'Vamos Juntos (MVJ)', text:text, url:url}).catch(()=>{});
+  } else {
+    navigator.clipboard.writeText(url).then(()=>{
+      const btn = document.querySelector('.share-btn');
+      const old = btn.innerHTML;
+      btn.innerHTML = '✅ Link copiado!';
+      setTimeout(()=>{btn.innerHTML = old;}, 1800);
+    });
+  }
+}
 function openLightbox(imgEl){
   const lb = document.getElementById('lightbox');
   const lbImg = document.getElementById('lightboxImg');
