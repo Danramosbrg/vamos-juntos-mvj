@@ -94,6 +94,15 @@
   .gallery figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:rgba(0,0,0,.15);}
   .gallery img{display:block;width:100%;height:220px;object-fit:cover;}
   .gallery figcaption{padding:10px 12px;color:#cfc3ae;font-size:.82rem;line-height:1.3;}
+  .item-list{list-style:none;margin:0;padding:0;}
+  .item-list li{
+    padding:10px 0; border-bottom:1px solid rgba(255,255,255,.1);
+    color:#e5ddd0; font-size:.95rem;
+  }
+  .item-list li:last-child{border-bottom:none;}
+  .total-line{text-align:center;margin-top:16px;font-size:1.1rem;color:var(--gold-light);}
+  .total-line strong{font-size:1.3rem;}
+  .note{color:#cfc3ae;font-size:.82rem;line-height:1.4;margin:14px 0 0;}
 </style>
 </head>
 <body>
@@ -108,13 +117,13 @@
 
   <div class="card progress-card">
     <div class="label">ARRECADADO</div>
-    <div class="amount" id="raisedAmount">R$ 2.000</div>
+    <div class="amount" id="raisedAmount">R$ 2.003,88</div>
     <div class="bar-outer">
       <div class="bar-inner" id="barInner" style="width:100%;">100%</div>
     </div>
     <div class="meta-line">Meta: <strong>R$ 2.000</strong></div>
     <div class="meta-sub" id="faltaLine">Meta alcançada! 🎉 Obrigado a todos que ajudaram ou participaram de alguma forma dessa ação social!</div>
-    <div class="updated">Atualizado em 27/12</div>
+    <div class="updated">Atualizado em 28/12</div>
   </div>
 
   <div class="card about">
@@ -126,8 +135,46 @@
   <div class="card" style="text-align:center;">
     <h2 style="color:var(--gold-light);margin-top:0;">DOAÇÕES ENCERRADAS! 🙌🏽</h2>
     <p>OBRIGADO a todos que ajudaram ou participaram de alguma forma desta ação social!</p>
-    <p>Em breve compartilharemos informações sobre a compra dos itens aqui mesmo, no link do site da ação do MVJ.</p>
     <p><strong>Vamos juntos! 🙌🏽</strong></p>
+  </div>
+
+  <div class="card">
+    <h2 style="color:var(--gold-light);margin-top:0;">🛒 O que foi comprado</h2>
+    <ul class="item-list">
+      <li>576 fraldas (geriátricas e infantis)</li>
+      <li>500 luvas descartáveis (5 pacotes de 100un)</li>
+      <li>5,9 litros de sabonetes líquidos corporais</li>
+      <li>4,9kg de latas de leite Ninho (5 latas de 975g)</li>
+      <li>4kg de latas de Nestogênio 2 (5 latas de 800g)</li>
+      <li>1,5kg de rolos de algodão (3 rolos de 500g)</li>
+      <li>1,5 litros de loções hidratantes corporais (3 un de 500ml)</li>
+      <li>360g de pomadas de assadura (3 potes de 120g)</li>
+    </ul>
+    <div class="total-line">Total investido: <strong>R$ 2.003,88</strong></div>
+    <p class="note">Alguns itens precisaram ser substituídos e a lista foi adaptada de acordo com a necessidade informada pela Obra Social Dona Meca nos últimos dias da arrecadação.</p>
+  </div>
+
+  <div class="card">
+    <h2 style="color:var(--gold-light);margin-top:0;">🧾 Notas fiscais</h2>
+    <p class="gallery-intro">Para total transparência, seguem as notas fiscais das compras (dados pessoais de terceiros removidos).</p>
+    <div class="gallery">
+      <figure>
+        <img src="img/nota-venancio.jpg" alt="Nota fiscal da farmácia Venâncio Produtos Farmacêuticos">
+        <figcaption>Venâncio Produtos Farmacêuticos</figcaption>
+      </figure>
+      <figure>
+        <img src="img/nota-elimar.jpg" alt="Nota fiscal da Drogaria Elimar do Valqueire">
+        <figcaption>Drogaria Elimar do Valqueire</figcaption>
+      </figure>
+      <figure>
+        <img src="img/nota-pacheco.jpg" alt="Nota fiscal da Drogaria Pacheco">
+        <figcaption>Drogaria Pacheco</figcaption>
+      </figure>
+      <figure>
+        <img src="img/nota-assai.jpg" alt="Nota fiscal do Assaí Atacadista">
+        <figcaption>Assaí Atacadista</figcaption>
+      </figure>
+    </div>
   </div>
 
   <div class="card">
@@ -169,27 +216,27 @@
     <h2>🙌 Já estão ajudando</h2>
     <div class="donor-grid">
       <span class="donor-pill">Dan B.</span>
-      <span class="donor-pill">Carlos Jr.</span>
       <span class="donor-pill">Jessica P.</span>
       <span class="donor-pill">Rômulo S.</span>
-      <span class="donor-pill">Karina G.</span>
-      <span class="donor-pill">Vinícius F.</span>
-      <span class="donor-pill">Antônio C.</span>
+      <span class="donor-pill">Karina S.</span>
+      <span class="donor-pill">Vinícius S.</span>
+      <span class="donor-pill">Antônio L.</span>
       <span class="donor-pill">Wandrey A.</span>
       <span class="donor-pill">Edu N. &amp; Raquel</span>
       <span class="donor-pill">Bianca S.</span>
-      <span class="donor-pill">José J.</span>
-      <span class="donor-pill">Natália E.</span>
-      <span class="donor-pill">Marcos V.</span>
-      <span class="donor-pill">Jeniffer D.</span>
+      <span class="donor-pill">José F.</span>
+      <span class="donor-pill">Wallace F.</span>
+      <span class="donor-pill">Natália M.</span>
+      <span class="donor-pill">Marcos L.</span>
+      <span class="donor-pill">Jeniffer R.</span>
       <span class="donor-pill">Marcílio S.</span>
-      <span class="donor-pill">Victor H.</span>
-      <span class="donor-pill">Ana C.</span>
+      <span class="donor-pill">Victor R.</span>
+      <span class="donor-pill">Ana P.</span>
       <span class="donor-pill">Priscilla C.</span>
-      <span class="donor-pill">Camila P.</span>
-      <span class="donor-pill">Valdelis M.</span>
       <span class="donor-pill">B2Z Soluções e Negócios</span>
-      <span class="donor-pill">Wallace S.</span>
+      <span class="donor-pill">Valdelis M.</span>
+      <span class="donor-pill">Camila P.</span>
+      <span class="donor-pill">Carlos Jr.</span>
     </div>
   </div>
 
