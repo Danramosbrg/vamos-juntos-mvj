@@ -48,12 +48,28 @@
   .meta-line{margin-top:14px;color:#e5ddd0;font-size:1.05rem;}
   .meta-sub{color:var(--gold-light);font-size:.95rem;margin-top:6px;font-weight:600;}
   .updated{color:#a99a85;font-size:.75rem;margin-top:14px;}
-  .donors h2{color:var(--gold-light); font-size:1.3rem; margin-top:0;}
+  .donors h2{color:var(--gold-light); font-size:1.3rem; margin-top:0; margin-bottom:4px;}
+  .donors-sub{color:#cfc3ae;font-size:.88rem;margin:0 0 18px;}
   .donor-grid{display:flex;flex-wrap:wrap;gap:10px;}
   .donor-pill{
+    display:flex; align-items:center; gap:8px;
     background:rgba(255,255,255,.08); border:1px solid rgba(212,160,60,.4);
-    border-radius:20px; padding:7px 14px; font-size:.88rem; color:#efe6d4;
+    border-radius:30px; padding:6px 14px 6px 6px; font-size:.88rem; color:#efe6d4;
+    transition:transform .15s ease, background .15s ease;
   }
+  .donor-pill:hover{transform:translateY(-2px); background:rgba(255,255,255,.14);}
+  .donor-avatar{
+    width:26px; height:26px; border-radius:50%; flex:0 0 auto;
+    display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:.8rem; color:#fff;
+  }
+  .donor-pill:nth-child(7n+1) .donor-avatar{background:var(--coral);}
+  .donor-pill:nth-child(7n+2) .donor-avatar{background:var(--teal);}
+  .donor-pill:nth-child(7n+3) .donor-avatar{background:#5a96d2;}
+  .donor-pill:nth-child(7n+4) .donor-avatar{background:#de6e96;}
+  .donor-pill:nth-child(7n+5) .donor-avatar{background:var(--gold);}
+  .donor-pill:nth-child(7n+6) .donor-avatar{background:#8b6fd1;}
+  .donor-pill:nth-child(7n+7) .donor-avatar{background:#5fb87a;}
   .delivery{text-align:center;}
   .delivery .date{color:var(--gold-light);font-weight:700;font-size:1.3rem;}
   .photos-placeholder{
@@ -123,30 +139,31 @@
   </div>
 
   <div class="card donors">
-    <h2>🙌 Já estão ajudando</h2>
+    <h2>🙌 Quem fez isso acontecer</h2>
+    <p class="donors-sub">22 pessoas e parceiros, cada um à sua forma 💛</p>
     <div class="donor-grid">
-      <span class="donor-pill">Dan B.</span>
-      <span class="donor-pill">Jessica P.</span>
-      <span class="donor-pill">Rômulo S.</span>
-      <span class="donor-pill">Karina S.</span>
-      <span class="donor-pill">Vinícius S.</span>
-      <span class="donor-pill">Antônio L.</span>
-      <span class="donor-pill">Wandrey A.</span>
-      <span class="donor-pill">Edu N. &amp; Raquel</span>
-      <span class="donor-pill">Bianca S.</span>
-      <span class="donor-pill">José F.</span>
-      <span class="donor-pill">Wallace F.</span>
-      <span class="donor-pill">Natália M.</span>
-      <span class="donor-pill">Marcos L.</span>
-      <span class="donor-pill">Jeniffer R.</span>
-      <span class="donor-pill">Marcílio S.</span>
-      <span class="donor-pill">Victor R.</span>
-      <span class="donor-pill">Ana P.</span>
-      <span class="donor-pill">Priscilla C.</span>
-      <span class="donor-pill">B2Z Soluções e Negócios</span>
-      <span class="donor-pill">Valdelis M.</span>
-      <span class="donor-pill">Camila P.</span>
-      <span class="donor-pill">Carlos Jr.</span>
+      <span class="donor-pill"><span class="donor-avatar">D</span>Dan B.</span>
+      <span class="donor-pill"><span class="donor-avatar">J</span>Jessica P.</span>
+      <span class="donor-pill"><span class="donor-avatar">R</span>Rômulo S.</span>
+      <span class="donor-pill"><span class="donor-avatar">K</span>Karina S.</span>
+      <span class="donor-pill"><span class="donor-avatar">V</span>Vinícius S.</span>
+      <span class="donor-pill"><span class="donor-avatar">A</span>Antônio L.</span>
+      <span class="donor-pill"><span class="donor-avatar">W</span>Wandrey A.</span>
+      <span class="donor-pill"><span class="donor-avatar">E</span>Edu N. &amp; Raquel</span>
+      <span class="donor-pill"><span class="donor-avatar">B</span>Bianca S.</span>
+      <span class="donor-pill"><span class="donor-avatar">J</span>José F.</span>
+      <span class="donor-pill"><span class="donor-avatar">W</span>Wallace F.</span>
+      <span class="donor-pill"><span class="donor-avatar">N</span>Natália M.</span>
+      <span class="donor-pill"><span class="donor-avatar">M</span>Marcos L.</span>
+      <span class="donor-pill"><span class="donor-avatar">J</span>Jeniffer R.</span>
+      <span class="donor-pill"><span class="donor-avatar">M</span>Marcílio S.</span>
+      <span class="donor-pill"><span class="donor-avatar">V</span>Victor R.</span>
+      <span class="donor-pill"><span class="donor-avatar">A</span>Ana P.</span>
+      <span class="donor-pill"><span class="donor-avatar">P</span>Priscilla C.</span>
+      <span class="donor-pill"><span class="donor-avatar">B</span>B2Z Soluções e Negócios</span>
+      <span class="donor-pill"><span class="donor-avatar">V</span>Valdelis M.</span>
+      <span class="donor-pill"><span class="donor-avatar">C</span>Camila P.</span>
+      <span class="donor-pill"><span class="donor-avatar">C</span>Carlos Jr.</span>
     </div>
   </div>
 
