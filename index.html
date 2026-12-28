@@ -48,17 +48,6 @@
   .meta-line{margin-top:14px;color:#e5ddd0;font-size:1.05rem;}
   .meta-sub{color:var(--gold-light);font-size:.95rem;margin-top:6px;font-weight:600;}
   .updated{color:#a99a85;font-size:.75rem;margin-top:14px;}
-  .pix-box{
-    background:var(--gold); color:var(--navy); border-radius:18px; padding:24px;
-    text-align:center; margin-bottom:24px;
-  }
-  .pix-box .label{font-weight:800;letter-spacing:1px;font-size:1rem;}
-  .pix-key{font-size:1.3rem;font-weight:800;margin:10px 0;word-break:break-all;}
-  .copy-btn{
-    background:var(--navy); color:var(--gold-light); border:none; padding:10px 22px;
-    border-radius:30px; font-weight:700; cursor:pointer; font-size:.9rem;
-  }
-  .copy-btn:active{opacity:.8;}
   .donors h2{color:var(--gold-light); font-size:1.3rem; margin-top:0;}
   .donor-grid{display:flex;flex-wrap:wrap;gap:10px;}
   .donor-pill{
@@ -72,7 +61,14 @@
     text-align:center; color:#cfc3ae; font-size:.95rem;
   }
   footer{text-align:center;color:#a99a85;font-size:.85rem;margin-top:30px;}
-  .credibility{text-align:center;color:#c9bca8;font-size:.9rem;margin-top:-18px;margin-bottom:26px;}
+  .credibility{text-align:center;margin-top:-18px;margin-bottom:26px;}
+  .credibility a{
+    color:var(--gold-light); font-size:.9rem; text-decoration:none; font-weight:600;
+    display:inline-flex; align-items:center; gap:6px;
+  }
+  .credibility a:hover{text-decoration:underline;}
+  .video-wrap{position:relative;border-radius:14px;overflow:hidden;background:#000;margin-top:18px;}
+  .video-wrap video{display:block;width:100%;max-height:70vh;}
   .gallery-intro{color:#e5ddd0;line-height:1.6;margin-top:0;}
   .gallery-intro strong{color:var(--gold-light);}
   .gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px;}
@@ -126,11 +122,41 @@
     <div class="updated">Atualizado em 28/12</div>
   </div>
 
+  <div class="card donors">
+    <h2>🙌 Já estão ajudando</h2>
+    <div class="donor-grid">
+      <span class="donor-pill">Dan B.</span>
+      <span class="donor-pill">Jessica P.</span>
+      <span class="donor-pill">Rômulo S.</span>
+      <span class="donor-pill">Karina S.</span>
+      <span class="donor-pill">Vinícius S.</span>
+      <span class="donor-pill">Antônio L.</span>
+      <span class="donor-pill">Wandrey A.</span>
+      <span class="donor-pill">Edu N. &amp; Raquel</span>
+      <span class="donor-pill">Bianca S.</span>
+      <span class="donor-pill">José F.</span>
+      <span class="donor-pill">Wallace F.</span>
+      <span class="donor-pill">Natália M.</span>
+      <span class="donor-pill">Marcos L.</span>
+      <span class="donor-pill">Jeniffer R.</span>
+      <span class="donor-pill">Marcílio S.</span>
+      <span class="donor-pill">Victor R.</span>
+      <span class="donor-pill">Ana P.</span>
+      <span class="donor-pill">Priscilla C.</span>
+      <span class="donor-pill">B2Z Soluções e Negócios</span>
+      <span class="donor-pill">Valdelis M.</span>
+      <span class="donor-pill">Camila P.</span>
+      <span class="donor-pill">Carlos Jr.</span>
+    </div>
+  </div>
+
   <div class="card about">
     <h2>Ajudando a Obra Social Dona Meca</h2>
     <p>Instituição em Taquara, Rio de Janeiro, que há 3 décadas cuida de crianças com deficiência física. Organizamos essa campanha entre amigos para ajudar na compra de itens essenciais de higiene e alimentação para a instituição.</p>
   </div>
-  <div class="credibility">Conheça: @obrasocialdonameca</div>
+  <div class="credibility">
+    <a href="https://www.instagram.com/obrasocialdonameca/" target="_blank" rel="noopener">📷 Conheça: @obrasocialdonameca</a>
+  </div>
 
   <div class="card" style="text-align:center;">
     <h2 style="color:var(--gold-light);margin-top:0;">DOAÇÕES ENCERRADAS! 🙌🏽</h2>
@@ -178,39 +204,6 @@
     <p class="zoom-hint">🔍 Toque em uma nota para ampliar</p>
   </div>
 
-  <div class="pix-box">
-    <div class="label">✅ ARRECADAÇÃO ENCERRADA</div>
-    <div class="meta-sub" style="margin-top:4px;">Chave PIX usada durante a campanha — obrigado a quem contribuiu!</div>
-  </div>
-
-  <div class="card donors">
-    <h2>🙌 Já estão ajudando</h2>
-    <div class="donor-grid">
-      <span class="donor-pill">Dan B.</span>
-      <span class="donor-pill">Jessica P.</span>
-      <span class="donor-pill">Rômulo S.</span>
-      <span class="donor-pill">Karina S.</span>
-      <span class="donor-pill">Vinícius S.</span>
-      <span class="donor-pill">Antônio L.</span>
-      <span class="donor-pill">Wandrey A.</span>
-      <span class="donor-pill">Edu N. &amp; Raquel</span>
-      <span class="donor-pill">Bianca S.</span>
-      <span class="donor-pill">José F.</span>
-      <span class="donor-pill">Wallace F.</span>
-      <span class="donor-pill">Natália M.</span>
-      <span class="donor-pill">Marcos L.</span>
-      <span class="donor-pill">Jeniffer R.</span>
-      <span class="donor-pill">Marcílio S.</span>
-      <span class="donor-pill">Victor R.</span>
-      <span class="donor-pill">Ana P.</span>
-      <span class="donor-pill">Priscilla C.</span>
-      <span class="donor-pill">B2Z Soluções e Negócios</span>
-      <span class="donor-pill">Valdelis M.</span>
-      <span class="donor-pill">Camila P.</span>
-      <span class="donor-pill">Carlos Jr.</span>
-    </div>
-  </div>
-
   <div class="card delivery">
     <h2 style="color:var(--gold-light);margin-top:0;">📦 Entrega dos kits</h2>
     <div class="date">Terça-feira, 29/12</div>
@@ -249,9 +242,9 @@
   </div>
 
   <div class="card">
-    <h2 style="color:var(--gold-light);margin-top:0;">📷 Fotos da entrega</h2>
+    <h2 style="color:var(--gold-light);margin-top:0;">📷 Fotos e vídeo da entrega</h2>
     <div class="photos-placeholder" id="photosArea">
-      As fotos da entrega serão publicadas aqui em breve, logo após a terça-feira (29/12).
+      As fotos e o vídeo da entrega serão publicados aqui em breve, logo após a terça-feira (29/12).
     </div>
   </div>
 
