@@ -145,7 +145,7 @@
     <div class="meta-line">Meta: <strong>R$ 2.000</strong></div>
     <div class="meta-sub" id="faltaLine">Meta alcançada! 🎉 Obrigado a todos que ajudaram ou participaram de alguma forma dessa ação social!</div>
     <button class="share-btn" onclick="shareSite()">📤 Compartilhar</button>
-    <div class="updated">Atualizado em 28/12</div>
+    <div class="updated">Atualizado em 29/12</div>
   </div>
 
   <div class="card donors">
@@ -233,7 +233,7 @@
 
   <div class="card delivery">
     <h2 style="color:var(--gold-light);margin-top:0;">📦 Entrega das doações</h2>
-    <div class="date">Terça-feira, 29/12</div>
+    <div class="date">Entregue terça-feira, 29/12</div>
     <p style="color:#cfc3ae;margin-bottom:0;">Direto na Obra Social Dona Meca</p>
   </div>
 
@@ -270,9 +270,39 @@
 
   <div class="card">
     <h2 style="color:var(--gold-light);margin-top:0;">📷 Fotos e vídeo da entrega</h2>
-    <div class="photos-placeholder" id="photosArea">
-      Em breve, imagens da entrega.
+    <div class="video-wrap">
+      <video controls playsinline preload="metadata" poster="img/entrega-poster.jpg">
+        <source src="img/entrega.mp4" type="video/mp4">
+      </video>
     </div>
+    <p class="zoom-hint">A entrega direto na Obra Social Dona Meca</p>
+    <div class="gallery">
+      <figure>
+        <img src="img/entrega-equipe.jpg" alt="Equipe do Movimento Vamos Juntos antes da saída" loading="lazy" onclick="openLightbox(this)">
+        <figcaption>A equipe, antes de sair para a entrega</figcaption>
+      </figure>
+      <figure>
+        <img src="img/entrega-carro.jpg" alt="Porta-malas do carro cheio de doações" loading="lazy" onclick="openLightbox(this)">
+        <figcaption>Tudo carregado, pronto para seguir viagem</figcaption>
+      </figure>
+      <figure>
+        <img src="img/entrega-caminho.jpg" alt="Equipe levando as doações a pé até a Obra Social Dona Meca" loading="lazy" onclick="openLightbox(this)">
+        <figcaption>Levando tudo até a porta da OSDM</figcaption>
+      </figure>
+      <figure>
+        <img src="img/entrega-organizando.jpg" alt="Equipe organizando as doações na mesa da Obra Social Dona Meca" loading="lazy" onclick="openLightbox(this)">
+        <figcaption>Organizando tudo já lá dentro</figcaption>
+      </figure>
+      <figure>
+        <img src="img/entrega-corredor.jpg" alt="Corredor da Obra Social Dona Meca com desenhos das crianças" loading="lazy" onclick="openLightbox(this)">
+        <figcaption>Passando pelo corredor, cheio de desenhos das crianças</figcaption>
+      </figure>
+      <figure>
+        <img src="img/entrega-apresentacao.jpg" alt="Equipe do Movimento Vamos Juntos com as doações entregues na Obra Social Dona Meca" loading="lazy" onclick="openLightbox(this)">
+        <figcaption>Entrega feita, direto na Obra Social Dona Meca</figcaption>
+      </figure>
+    </div>
+    <p class="zoom-hint">🔍 Toque em uma foto para ampliar</p>
   </div>
 
   <footer>
